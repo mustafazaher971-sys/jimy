@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>جيمي | شحن ألعاب أونلاين</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpeg" href="1.jpeg">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Cairo", sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            direction: rtl;
+            color: #91fb9f9c;
+            background:
+                linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url("5.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        .profile {
+            min-height: 100vh;
+            text-align: center;
+            padding: 90px 20px;
+            backdrop-filter: blur(2px);
+        }
+
+        .profile img {
+            width: 190px;
+            height: 190px;
+            border-radius: 50%;
+            border: 4px solid #e10600;
+            box-shadow: 0 0 30px rgba(225,6,0,.7);
+            margin-bottom: 20px;
+        }
+
+        .profile h1 {
+            font-size: 48px;
+        }
+
+        .tagline {
+            color: #e10600;
+            font-size: 18px;
+            margin: 15px 0 30px;
+        }
+
+        .profile button {
+            background: #e10600;
+            color: #fff;
+            border: none;
+            padding: 12px 35px;
+            font-size: 18px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .profile button:hover {
+            background: #fff;
+            color: #000;
+        }
+
+        section {
+            padding: 70px 15%;
+            text-align: center;
+            background: rgba(0,0,0,0.65);
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #ddd;
+        }
+
+        .contact {
+            background: rgba(10,10,10,0.85);
+        }
+
+        .phones {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .phones a {
+            background: #1b1b1b;
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #fff;
+            transition: .3s;
+        }
+
+        .phones a:hover {
+            background: #e10600;
+        }
+
+        footer {
+            background: rgba(0,0,0,0.9);
+            padding: 20px;
+            text-align: center;
+            color: #777;
+        }
+
+        .social-float {
+            position: fixed;
+            left: 15px;
+            bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 999;
+        }
+
+        .social-float a {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,.6);
+            transition: .3s;
+            text-align: center;
+        }
+
+        .social-float a:hover {
+            transform: scale(1.15);
+        }
+
+        .whatsapp { background: #25D366; }
+        .facebook { background: #1877F2; }
+        .instagram {
+            background: radial-gradient(circle at 30% 107%,
+            #fdf497 0%, #fdf497 5%, #fd5949 45%,
+            #d6249f 60%, #285AEB 90%);
+        }
+        .tiktok { background: #000; }
+
+        @media (max-width: 768px) {
+            section {
+                padding: 60px 8%;
+            }
+            .profile h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="profile">
+    <img src="1.jpeg" alt="JIMY Shop">
+    <h1>̨چۚــﯧْۧــمۘــۑْۧ </h1>
+    <p class="tagline"> ꧁༒ متجرك لشحن جميع الألعاب أونلاين ༒꧂ </p>
+    <button id="scrollBtn">تواصل معنا</button>
+</header>
+
+<section class="about">
+    <h2>عن جيمي</h2>
+    <p>
+        جيمي شوب متخصص في شحن جميع الألعاب الأونلاين  
+        بسرعة – أمان – أسعار منافسة  
+        ونخدمك في أي وقت.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>📞 أرقام التواصل</h2>
+
+    <div class="phones">
+        <!-- لكل رقم خيار اتصال وتلجرام -->
+        <a href="tel:01099724584">📞 01099724584</a>
+        <a href="https://t.me/01099724584" target="_blank">💬 01099724584 (Telegram)</a>
+
+        <a href="tel:01070497551">📞 01070497551</a>
+        <a href="https://t.me/01070497551" target="_blank">💬 01070497551 (Telegram)</a>
+
+        <a href="tel:01080864172">📞 01080864172</a>
+        <a href="https://t.me/01080864172" target="_blank">💬 01080864172 (Telegram)</a>
+    </div>
+</section>
+
+<footer>
+</footer>
+
+<div class="social-float">
+    <a href="https://whatsapp.com/channel/0029VbBtc2s1t90eSkCLeB2o" target="_blank" class="whatsapp">قناة</a>
+    <a href="https://chat.whatsapp.com/IPBHOLOhwYXGGcjFoqQXhR" target="_blank" class="whatsapp">جروب</a>
+    <a href="https://www.facebook.com/share/1APdvtQ8of/" target="_blank" class="facebook">FB</a>
+    <a href="https://www.instagram.com/jamy_______shop" target="_blank" class="instagram">IG</a>
+    <a href="https://www.tiktok.com/@gmevv77" target="_blank" class="tiktok">TT</a>
+</div>
+
+<script>
+    document.getElementById("scrollBtn").onclick = () => {
+        document.getElementById("contact")
+            .scrollIntoView({ behavior: "smooth" });
+    };
+
+    const socials = document.querySelectorAll(".social-float a");
+    window.onload = () => {
+        socials.forEach((btn, i) => {
+            btn.style.transform = "translateX(-80px)";
+            setTimeout(() => {
+                btn.style.transform = "translateX(0)";
+            }, i * 150);
+        });
+    };
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+https:///mustafazaher971-sys/jimy-sho.git
